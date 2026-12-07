@@ -1,46 +1,46 @@
 # Annonce Etsy — FR (à copier-coller)
 
-**Prix conseillé : 5,90 €** (cohérent avec « Recettes de Mima » à 5,90 € ; pack plus complet : 30 pages)
-Type : **Produit numérique** (fichier PDF, téléchargement instantané)
+**Prix conseillé : 5,90 €** — produit numérique (PDF, téléchargement instantané, 29 pages A4)
+**Concurrence constatée** : des planners Ramadan existent à ~6,60 $ (2,2 k avis) et ~17 $ (10 k avis). Notre angle : style zellige marocain, en français.
 
 ## Titre (≤ 140 caractères)
-Pack Ramadan imprimable PDF : 8 recettes marocaines, coloriages zellige, planner 30 jours, menu iftar
+Planner Ramadan imprimable PDF : 30 jours, menus iftar, liste de courses, coloriages zellige marocain
 
 ## 13 tags (≤ 20 caractères chacun)
-1. pack ramadan
-2. planner ramadan
-3. recettes ramadan
-4. ramadan imprimable
-5. coloriage zellige
-6. menu iftar
-7. recettes marocaines
-8. ramadan pdf
-9. cadeau ramadan
-10. ramadan enfants
-11. harira recette
-12. calendrier ramadan
-13. decoration ramadan
+1. planner ramadan
+2. ramadan imprimable
+3. menu iftar
+4. coloriage zellige
+5. calendrier ramadan
+6. ramadan pdf
+7. cadeau ramadan
+8. ramadan enfants
+9. carnet ramadan
+10. liste de courses
+11. journal ramadan
+12. decoration ramadan
+13. ramadan moubarak
 
 ## Description
-**Le pack tout-en-un pour un Ramadan organisé et apaisé — PDF à télécharger et imprimer.**
+**Le planner de Ramadan en français, à imprimer — 29 pages A4, PDF à télécharger.**
 
-Ce que vous recevez (1 fichier PDF, 30 pages, format A4) :
-• 8 recettes traditionnelles : harira, dattes et lait, msemen, tajine de poulet aux olives et citron confit, briouates aux amandes, chebakia, sellou, salade d'oranges à la cannelle
-• 6 pages à colorier aux motifs zellige (rosace, étoile à 12 branches, damier d'étoiles, nid d'abeilles, anneaux, carrés emboîtés)
-• Un planner de 30 jours : menu de l'iftar, menu du s'hoor, lecture, bonne action, verres d'eau, gratitude
+Ce que vous recevez :
+• Un planner de 30 jours : menu de l'iftar, menu du s'hoor, lecture, bonne action du jour, verres d'eau, gratitude
+• 4 pages de menus de la semaine avec liste de courses (à remplir avec vos propres plats)
+• 6 pages à colorier aux motifs inspirés du zellige marocain
 • Une page d'intention pour le mois
+• Pas de date figée : utilisable chaque année
 
-Comment ça marche : après l'achat, téléchargez le fichier depuis votre compte Etsy (Achats et avis → Télécharger les fichiers). Imprimez en A4, ou remplissez sur tablette avec un stylet.
+Comment ça marche : après l'achat, téléchargez le PDF depuis votre compte Etsy (Achats et avis → Télécharger les fichiers). Imprimez en A4, ou remplissez sur tablette avec un stylet.
 
-Bon à savoir : produit numérique, aucun envoi physique. Pas de remboursement après téléchargement (fichier numérique) ; contactez-moi en cas de souci d'ouverture du fichier. Usage personnel uniquement : revente et partage du fichier interdits. Les recettes ne remplacent pas un avis médical.
+Bon à savoir : produit numérique, rien n'est expédié. Pas de remboursement après téléchargement ; contactez-moi si le fichier ne s'ouvre pas. Usage personnel : revente et partage interdits. Ce document ne contient pas de recettes.
 
-Version anglaise du même pack incluse dans l'annonce EN (fichier distinct).
+**Transparence IA :** les motifs de coloriage sont générés par programme informatique (assistance IA) ; la mise en page et le choix des contenus sont de l'auteur.
 
-## Les 5 images à mettre en avant (1000×1000 mini, idéal 2000×2000)
-1. **Couverture** (page 1 du PDF) + mention « 30 pages · PDF · imprimable »
-2. **Recettes** : capture de la page Harira / Msemen
-3. **Coloriages** : montage de 2 pages (rosace + étoile 12) à moitié coloriées
-4. **Planner** : une page jour 1-2 remplie à la main (photo ou capture)
-5. **Sommaire / contenu** : liste « 8 recettes · 6 coloriages · 30 jours » sur fond vert
-
-Aucune image ne doit montrer de faux avis ou de chiffres de ventes.
+## Les 5 images (1000×1000 mini, idéal 2000×2000) — images réelles du fichier, jamais de faux avis
+1. Couverture (page 1) + mention « 29 pages · PDF · imprimable »
+2. Page « Jour 1-2 » du planner, remplie à la main (capture ou photo imprimée)
+3. Montage de 2 coloriages (rosace + étoile) à moitié coloriés
+4. Page « Menus de la semaine + liste de courses »
+5. Sommaire : « Planner 30 jours · Menus · 6 coloriages » sur fond vert
+(Etsy exige un aperçu fidèle du contenu : n'ajoutez que des pages réellement présentes.)
